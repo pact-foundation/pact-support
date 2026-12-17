@@ -33,7 +33,7 @@ Gem::Specification.new do |spec|
   spec.add_development_dependency "rake", "~> 13.0"
   spec.add_development_dependency "webmock", "~> 5.1.0"
   spec.add_development_dependency "pry"
-  spec.add_development_dependency "fakefs", "~> 3.3.0"
+  spec.add_development_dependency "fakefs", "~> 3.4.0"
   spec.add_development_dependency "fiddle"
   spec.add_development_dependency "hashie", "~> 6.0"
   spec.add_development_dependency "activesupport"
